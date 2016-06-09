@@ -1,1 +1,1 @@
-Welcome to the geocoding-augmentation wiki!
+Documentation has been moved to [https://help.keboola.com/extractors/geocoding-augumentation/](https://help.keboola.com/extractors/geocoding-augumentation/).
